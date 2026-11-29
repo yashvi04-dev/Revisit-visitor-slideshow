@@ -12,6 +12,6 @@ function q($sql,$args=[]){$s=db()->prepare($sql);$s->execute($args);return $s;}
 function admin(){return !empty($_SESSION['admin']);}
 function login(){if(!hash_equals(config()['admin'],$_POST['password']??''))throw new RuntimeException('Incorrect password.');session_regenerate_id(true);$_SESSION['admin']=true;}
 function go($url='index.php'){header('Location: '.$url);exit;}
-function fail($e){if(db()->inTransaction())db()->rollBack();return $e instanceof PDOException?'Database operation failed.':$e->getMessage();}
+function fail($e){try{if(db()->inTransaction())db()->rollBack();}catch(Throwable $ignored){}return $e instanceof PDOException?'Database operation failed.':$e->getMessage();}
 function head($title){echo '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'.h($title).'</title><link rel="stylesheet" href="style.css"><body><main><nav><a class="brand" href="index.php">'.h($title).'</a><a href="admin.php">Control room</a></nav>';}
 function foot(){echo '</main></body></html>';}

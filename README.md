@@ -1,4 +1,6 @@
 # revisit
+Visitor uploads, consent, returning visitor cookie, public live memory wall and owner removal controls.
+
 Core PHP 8+, MySQL/MariaDB, PDO, custom CSS and vanilla JavaScript. No build step.
 
 ## Setup
@@ -9,3 +11,5 @@ Core PHP 8+, MySQL/MariaDB, PDO, custom CSS and vanilla JavaScript. No build ste
 5. Use HTTPS outside localhost. PHP requires pdo_mysql and fileinfo.
 
 No deployed URL yet. See tests.md for verification status.
+
+For Revisit, open display.php in a second tab. Configure PHP upload limits as described in ASSUMPTIONS.md.
