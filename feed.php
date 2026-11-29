@@ -1,0 +1,1 @@
+<?php require 'common.php';header('Content-Type: application/json');echo json_encode(q('SELECT queue.id,photos.id AS photo,visitors.name FROM queue JOIN photos ON photos.id=queue.photo_id JOIN visitors ON visitors.id=photos.visitor_id WHERE queue.id>? ORDER BY queue.id LIMIT 1',[(int)($_GET['after']??0)])->fetch(PDO::FETCH_ASSOC)?:null);
