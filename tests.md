@@ -16,3 +16,15 @@ No MySQL server or PDO MySQL driver is available in the build environment. Run t
 - Upload from two browsers simultaneously; verify all entries appear in order without loss.
 - Withdraw consent; verify images return 404 and queue entries disappear.
 - Admin remove a photo; verify it no longer appears.
+
+## Studio edition verification
+```text
+No syntax errors detected in admin.php
+No syntax errors detected in common.php
+No syntax errors detected in config.example.php
+No syntax errors detected in display.php
+No syntax errors detected in feed.php
+No syntax errors detected in index.php
+No syntax errors detected in photo.php
+```
+Browser and database integration tests of this edition remain pending.

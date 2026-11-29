@@ -10,3 +10,6 @@ This is a starter record of actual interactions and build review, not a claim of
 
 ## Next prompt to use during testing
 Act as a PHP security and QA reviewer. Review this repository against the assignment. Identify reproducible failures, give exact reproduction steps, propose minimal patches, and distinguish verified results from hypotheses. Do not claim tests passed without evidence.
+
+7. User requested a playful, colourful professional SaaS interface. The first upgrade showed new markup with old burgundy styling in the user's browser screenshot. The exact cause was not confirmed; the revised studio homepage embeds its stylesheet to eliminate that dependency. Browser verification of the revised page is pending.
+8. User requested the entire project again rather than individual patches. Combined the revised homepage with the existing repository and aligned shared admin/display colours. PHP syntax checks performed; end-to-end testing remains pending.

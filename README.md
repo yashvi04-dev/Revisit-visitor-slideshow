@@ -13,3 +13,6 @@ Core PHP 8+, MySQL/MariaDB, PDO, custom CSS and vanilla JavaScript. No build ste
 No deployed URL yet. See tests.md for verification status.
 
 For Revisit, open display.php in a second tab. Configure PHP upload limits as described in ASSUMPTIONS.md.
+
+## Studio edition
+The visitor homepage includes its own stylesheet to avoid stale shared CSS. The admin and memory wall use the shared violet theme. If replacing an existing installation, keep your local configuration and existing database; do not reimport the schema unnecessarily. Refresh with Ctrl+F5.
